@@ -19,7 +19,7 @@ Privacy policy: [PRIVACY.md](PRIVACY.md). Contact: contact@banalyse.app
 
 # Banalyse — versions pour Windows
 
-Ce dépôt contient les versions publiées de **Banalyse pour Windows**, un logiciel d'analyse pour la physique expérimentale : analyse de données, chronographie et traitement des signaux. Il ne contient pas de code source.
+Ce dépôt contient les versions publiées de **Banalyse pour Windows**, un logiciel d'analyse pour la physique expérimentale : analyse de données, chronophotographie et traitement des signaux. Il ne contient pas de code source.
 
 **Pour installer Banalyse, passez par le site : https://banalyse.vercel.app/installer/**. Il indique le bon fichier, avec sa taille et son empreinte SHA-256.
 
